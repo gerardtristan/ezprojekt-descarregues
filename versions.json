@@ -1,3 +1,53 @@
 {
-  "versions": []
+  "versions": [
+    {
+      "version": "1.0.0",
+      "date": "2026-12-06",
+      "channel": "stable",
+      "notes": [
+        "Primera versió per a Windows, Mac i Linux.",
+        "Planifica amb el Gantt, el Kanban i el calendari, amb els buffers del projecte sempre a la vista.",
+        "Jekt t'ajuda a crear el pla, a canviar-lo amb paraules i a entendre com va el projecte.",
+        "Les dades es guarden al teu ordinador."
+      ],
+      "files": [
+        {
+          "platform": "windows",
+          "arch": "x64",
+          "kind": "exe",
+          "name": "ezProjekt-Setup-1.0.0.exe",
+          "url": "https://github.com/gerardtristan/ezprojekt-descarregues/releases/download/v1.0.0/ezProjekt-Setup-1.0.0.exe",
+          "size": 129233527,
+          "sha512": "i07bQ7f2EkwZT2JhGW/nTLlMa0bTuKwGMnnnjs9kBYCRsnUBEeMeK5oZL7ERAr6Q5AvSNPXTbFvdEAG9ryR27w=="
+        },
+        {
+          "platform": "mac",
+          "arch": "universal",
+          "kind": "dmg",
+          "name": "ezProjekt-1.0.0-universal.dmg",
+          "url": "https://github.com/gerardtristan/ezprojekt-descarregues/releases/download/v1.0.0/ezProjekt-1.0.0-universal.dmg",
+          "size": 245991126,
+          "sha512": "frH8yR8yulQ25JtzBERtYPa88aBtubpUaSYVtxX1V+XLzSFsVo3I2Y9Low2LO5BxyT3V9s7nxHp3tcbdWh++8A=="
+        },
+        {
+          "platform": "linux",
+          "arch": "x64",
+          "kind": "appimage",
+          "name": "ezProjekt-1.0.0.AppImage",
+          "url": "https://github.com/gerardtristan/ezprojekt-descarregues/releases/download/v1.0.0/ezProjekt-1.0.0.AppImage",
+          "size": 139660788,
+          "sha512": "MVaS+8MvRl8k6Y58ngKbjORQl05iSfnIuXExgBaBAvvLNfCbYDbYK3DzdfGdUz0zQ87vWySG18lZJLi2bzKDCA=="
+        },
+        {
+          "platform": "linux",
+          "arch": "x64",
+          "kind": "deb",
+          "name": "ezprojekt_1.0.0_amd64.deb",
+          "url": "https://github.com/gerardtristan/ezprojekt-descarregues/releases/download/v1.0.0/ezprojekt_1.0.0_amd64.deb",
+          "size": 110274332,
+          "sha512": "EgRYVmic1vZUawRp7zH6zmDJk1V/j7j5G+JjIa6VnasBHA3WELVb/AOmQFXMXzohDYHGDlobLgAMgekjpquQ8Q=="
+        }
+      ]
+    }
+  ]
 }
