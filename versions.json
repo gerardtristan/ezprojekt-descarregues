@@ -1,6 +1,53 @@
 {
   "versions": [
     {
+      "version": "1.0.1",
+      "date": "2026-12-07",
+      "channel": "stable",
+      "notes": [
+        "Ja pots entrar amb el teu compte i treballar en línia: la 1.0.0 no s'hi podia connectar.",
+        "Ja es poden connectar els serveis externs, com Google Calendar i Slack."
+      ],
+      "files": [
+        {
+          "platform": "windows",
+          "arch": "x64",
+          "kind": "exe",
+          "name": "ezProjekt-Setup-1.0.1.exe",
+          "url": "https://github.com/gerardtristan/ezprojekt-descarregues/releases/download/v1.0.1/ezProjekt-Setup-1.0.1.exe",
+          "size": 129233840,
+          "sha512": "mksEaXkzVrL1W5U4fd0BY3d1aHJMCrLEbXDA7H1dmjNIxLiheQESlCc3+c4JApQ18xUj1R8oc2O2fvF9gHGGvA=="
+        },
+        {
+          "platform": "mac",
+          "arch": "universal",
+          "kind": "dmg",
+          "name": "ezProjekt-1.0.1-universal.dmg",
+          "url": "https://github.com/gerardtristan/ezprojekt-descarregues/releases/download/v1.0.1/ezProjekt-1.0.1-universal.dmg",
+          "size": 245991323,
+          "sha512": "Cwor9uMWqf5cO9zIwrZASUbzsZ6Xh5wo/jduf4MF5ssSgF8VEzd4A5t4A6cGL9PMm0eo6542hSJW3/4DGDkHPA=="
+        },
+        {
+          "platform": "linux",
+          "arch": "x64",
+          "kind": "appimage",
+          "name": "ezProjekt-1.0.1.AppImage",
+          "url": "https://github.com/gerardtristan/ezprojekt-descarregues/releases/download/v1.0.1/ezProjekt-1.0.1.AppImage",
+          "size": 139660762,
+          "sha512": "Cux3421fVrw9aQOmVgGFm/NS9DhfTOlnaiKhqNRK/eVk8D0TqhXCuS5FM+lO98cScbLOvev7U2PLXOwhtMUwCA=="
+        },
+        {
+          "platform": "linux",
+          "arch": "x64",
+          "kind": "deb",
+          "name": "ezprojekt_1.0.1_amd64.deb",
+          "url": "https://github.com/gerardtristan/ezprojekt-descarregues/releases/download/v1.0.1/ezprojekt_1.0.1_amd64.deb",
+          "size": 110274580,
+          "sha512": "xUA+r5PqyQUR9DAbTup1mG8GFlJwU+RHMdHf3NJxD7pZGTqcCKc7KQUH0iM7Hr1DVT54RQlNu2wG7KIc24/AnQ=="
+        }
+      ]
+    },
+    {
       "version": "1.0.0",
       "date": "2026-12-06",
       "channel": "stable",
