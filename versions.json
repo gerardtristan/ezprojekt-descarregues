@@ -5,8 +5,7 @@
       "date": "2026-12-07",
       "channel": "stable",
       "notes": [
-        "Ja pots entrar amb el teu compte i treballar en línia: la 1.0.0 no s'hi podia connectar.",
-        "Ja es poden connectar els serveis externs, com Google Calendar i Slack."
+        "Ja pots entrar amb el teu compte i treballar en línia: la 1.0.0 no s'hi podia connectar."
       ],
       "files": [
         {
