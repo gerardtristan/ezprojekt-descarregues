@@ -1,6 +1,52 @@
 {
   "versions": [
     {
+      "version": "1.0.2",
+      "date": "2026-12-08",
+      "channel": "stable",
+      "notes": [
+        "L'app s'actualitza sola: a Windows i amb l'AppImage de Linux, la versió nova es baixa i s'instal·la quan tanques l'app; al Mac i amb el .deb, t'avisa i t'obre la pàgina de baixada."
+      ],
+      "files": [
+        {
+          "platform": "windows",
+          "arch": "x64",
+          "kind": "exe",
+          "name": "ezProjekt-Setup-1.0.2.exe",
+          "url": "https://github.com/gerardtristan/ezprojekt-descarregues/releases/download/v1.0.2/ezProjekt-Setup-1.0.2.exe",
+          "size": 129430850,
+          "sha512": "7Pu72iEGJLbryvmd2fUi9MKKubmoPj+ZiONGBG6iRq/QeqOuhWdbU+7Rb7Tm8Ib/mbpga2x4R6dJ9NCqt8zkGA=="
+        },
+        {
+          "platform": "mac",
+          "arch": "universal",
+          "kind": "dmg",
+          "name": "ezProjekt-1.0.2-universal.dmg",
+          "url": "https://github.com/gerardtristan/ezprojekt-descarregues/releases/download/v1.0.2/ezProjekt-1.0.2-universal.dmg",
+          "size": 246274455,
+          "sha512": "NhW/icN+6lnQ5RQNxcf/dxjmrcEMT4YhzJ46d84jQimwgDF1467WsJV/4g/a6SJ1qvT4GcysPebxezMLM5rJvg=="
+        },
+        {
+          "platform": "linux",
+          "arch": "x64",
+          "kind": "appimage",
+          "name": "ezProjekt-1.0.2.AppImage",
+          "url": "https://github.com/gerardtristan/ezprojekt-descarregues/releases/download/v1.0.2/ezProjekt-1.0.2.AppImage",
+          "size": 139931467,
+          "sha512": "gpfivNaBuggaA7Xmxb8aDKea5bFy1mSJaOWCbuzaj+Fj8RrTsIJG3upTA9sz2u6IglswkgiPV/yBfm5Z+DR3/Q=="
+        },
+        {
+          "platform": "linux",
+          "arch": "x64",
+          "kind": "deb",
+          "name": "ezprojekt_1.0.2_amd64.deb",
+          "url": "https://github.com/gerardtristan/ezprojekt-descarregues/releases/download/v1.0.2/ezprojekt_1.0.2_amd64.deb",
+          "size": 110507824,
+          "sha512": "ljf4Y1e5qnB8CSLwvfqwa3xmT0hATVPzkJGzI8a31OKEgOMl6k2oSZcAUrMcCrEjBY2iTYw4ovXuOZcxuiEjbg=="
+        }
+      ]
+    },
+    {
       "version": "1.0.1",
       "date": "2026-12-07",
       "channel": "stable",
