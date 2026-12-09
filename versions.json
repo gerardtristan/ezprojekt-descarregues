@@ -1,6 +1,53 @@
 {
   "versions": [
     {
+      "version": "1.0.4",
+      "date": "2026-12-09",
+      "channel": "stable",
+      "notes": [
+        "«Continua amb Microsoft»: pots entrar amb el teu compte de Microsoft (personal, de la feina o de l’escola).",
+        "ezProjekt es prepara per a la Microsoft Store, per a ordinadors amb Windows x64 i ARM; des d’allà s’instal·la sense avisos i s’actualitza sola."
+      ],
+      "files": [
+        {
+          "platform": "windows",
+          "arch": "x64",
+          "kind": "exe",
+          "name": "ezProjekt-Setup-1.0.4.exe",
+          "url": "https://github.com/gerardtristan/ezprojekt-descarregues/releases/download/v1.0.4/ezProjekt-Setup-1.0.4.exe",
+          "size": 129604790,
+          "sha512": "jdVdRdNyyScMlxtjIdf95hGQnN4k8mycGd80Z8Ejpn7oNtalJmLDUzGwQzIFCzVKtDrOIL8UNg4UFSAHx+irJQ=="
+        },
+        {
+          "platform": "mac",
+          "arch": "universal",
+          "kind": "dmg",
+          "name": "ezProjekt-1.0.4-universal.dmg",
+          "url": "https://github.com/gerardtristan/ezprojekt-descarregues/releases/download/v1.0.4/ezProjekt-1.0.4-universal.dmg",
+          "size": 246491451,
+          "sha512": "D7VQ5qxBkaEOYQ3Wp5VbI098iruOXXk+F2okVpv1W6Fu6+O0z3Vy8vgtDxS+sbMPqn87OYJ3dR4TmZs2TmC1kg=="
+        },
+        {
+          "platform": "linux",
+          "arch": "x64",
+          "kind": "appimage",
+          "name": "ezProjekt-1.0.4.AppImage",
+          "url": "https://github.com/gerardtristan/ezprojekt-descarregues/releases/download/v1.0.4/ezProjekt-1.0.4.AppImage",
+          "size": 140181528,
+          "sha512": "3/8YodMSlo0v9in4QcxpRn2PMKu6C63Ot9zUWec47fgc12TZaSdE1fBTCpHFDXG2lYIgZarvC/4a9YhPimjlJw=="
+        },
+        {
+          "platform": "linux",
+          "arch": "x64",
+          "kind": "deb",
+          "name": "ezprojekt_1.0.4_amd64.deb",
+          "url": "https://github.com/gerardtristan/ezprojekt-descarregues/releases/download/v1.0.4/ezprojekt_1.0.4_amd64.deb",
+          "size": 110645548,
+          "sha512": "6vYDbpNxb1WDXfO61TN3KjFLBhqPdU5373JeoNwqZIeYjRzKAprW/em8a3TTbgmj4tQ9Twb1zoFQzWbGQHoNyQ=="
+        }
+      ]
+    },
+    {
       "version": "1.0.3",
       "date": "2026-12-09",
       "channel": "stable",
