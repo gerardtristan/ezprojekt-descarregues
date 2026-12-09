@@ -1,6 +1,88 @@
 {
   "versions": [
     {
+      "version": "1.0.3",
+      "date": "2026-12-09",
+      "channel": "stable",
+      "notes": [
+        "Cal entrar amb el teu compte per obrir l'app: una pantalla pròpia, amb el codi en sis caselles, Google o GitHub.",
+        "Cada compte té les seves dades en aquest ordinador: si hi entra una altra persona, no veu els teus projectes. «Surt» no esborra res.",
+        "Sense connexió, l'app s'obre igualment durant 30 dies des de l'última vegada que vas entrar.",
+        "El diàleg d'entrar té les vores rodones i els logotips de Google i GitHub; també a la web.",
+        "La pàgina que surt al navegador després d'entrar amb Google o GitHub té el disseny de l'app i et torna a la finestra.",
+        "Els correus del codi porten la marca d'ezProjekt, en català, castellà o anglès.",
+        "Tot el projecte viatja al núvol (notes, línies base, festius, riscos, costos, pressupost, validacions, hores, assignacions i documents), i qualsevol persona amb compte pot «Desa al núvol».",
+        "«Documents» al projecte i «Documents» a Equip: els fitxers, les notes, les targetes del xat i els fitxers de les idees en una llista, amb filtres, i «Descriu-lo amb Jekt».",
+        "Dues persones poden editar la mateixa tasca alhora: els canvis en camps diferents es queden; a la descripció s'ajunten i, si topen, l'app pregunta.",
+        "«Qui hi té accés»: quatre nivells (Pot veure, Pot comentar, Pot editar, Administra), més opcions i la teva funció al projecte.",
+        "«Demana poder editar» i «Demana entrar»: qui administra rep un avís i un correu i ho aprova amb un clic.",
+        "Equip agrupa Xat i Documents; els errors de connexió s'expliquen amb paraules planeres i la sincronització diu quan s'ha fet per últim cop.",
+        "Amb l'espai de Jekt obert, la pantalla de darrere ja no es desplaça; en baixar per la conversa, l'esfera se'n va al costat esquerre, el quadre gran es plega i la conversa ocupa tota l'alçada, amb «Continua la conversa» a baix.",
+        "Les respostes de Jekt tenen format: negretes, títols, llistes, taules, codi i enllaços, sense emojis.",
+        "«Al costat» porta la conversa amb Jekt a un panell a la dreta mentre fas servir l'app, amb el projecte, la pestanya i la tasca on ets com a context; l'amplada i si és obert es recorden.",
+        "Pots preguntar a Jekt sobre una targeta, un gràfic, una fila de tasques, una barra del Gantt, una targeta del Kanban o un text seleccionat (botó, clic dret o Ctrl+K); Jekt s'obre al costat amb la pregunta preparada i no envia res fins que prems Envia.",
+        "Dins de la tasca, «Ajuda'm a decidir» posa les opcions una al costat de l'altra, amb el que té a favor i en contra, els riscos, el que falta saber i el que canvia al pla (calculat per l'app), sense triar-ne cap; es poden desar al registre de decisions com a decisió pendent o com a nota.",
+        "Xat nou: un general per a cada espai, grups, i una conversa per a cada projecte, fase i tasca, en un arbre; amb cerca, «No llegits», «Tot llegit» i enllaços que obren una conversa.",
+        "Els missatges diuen l'hora («avui 10:42»), es poden respondre amb cita, editar 15 minuts i esborrar; amb @mencions (i el seu avís), «Està escrivint…» i «Llegit».",
+        "Cada tasca té la seva conversa al formulari, amb el nombre de missatges a la llista i al Kanban, «Ajuda'm a respondre» i «Converteix en…» tasca, decisió o nota.",
+        "Amics: afegeix-ne per correu o @nom, escriu-los, convida'ls a un projecte, deixa de ser amics (amb Desfés) o bloqueja.",
+        "«Qui hi ha» al capçal d'un projecte compartit: prem una cara i veuràs on és, des de quan, «Ves-hi» i «Escriu-li»; a Privadesa pots amagar on ets.",
+        "Pots compartir una idea al xat amb una targeta, i qui la rep la pot desar a les seves idees.",
+        "A Windows i Linux ja no surt la barra de menú (File, Edit, View, Window) a dalt de la finestra; copiar, enganxar i desfer continuen funcionant.",
+        "Avui recomana com a molt cinc tasques, cadascuna amb el motiu, i la llista sencera és a «Totes les que es poden començar», amb filtre per projecte i cerca.",
+        "Les tres targetes del projecte (buffer, final i cost) són compactes, en una fila, i «Amplia» les fa créixer en una finestreta amb el gràfic sencer i més dades.",
+        "Quan a una targeta li falta una dada, el botó et porta on es posa (crear la línia base, la tarifa per hora, les estimacions…) i hi deixa el cursor.",
+        "A Cartera, els projectes sense punt al gràfic queden plegats, amb el motiu de cadascun i el botó per arreglar-ho.",
+        "Els festius generals es poden carregar d'un lloc (comunitat i municipi), i en canviar d'any l'app t'ofereix els del nou.",
+        "La jornada ja es pot canviar: «Jornada per defecte» a Configuració i la de cada projecte al seu calendari, amb el final nou abans d'aplicar-la i Desfés.",
+        "Les dates s'escriuen com vulguis («15/11», «demà», «dl», «+3d») i tenen un calendari que es fa servir amb el teclat.",
+        "Una fase diu «Feta» sola quan ho són totes les seves tasques, i no es pot posar a mà.",
+        "Pots afegir fitxers a qualsevol tasca i al projecte: arrossega'ls, obre'ls, descriu-los i treu-los amb Desfés.",
+        "Acabar un projecte té el seu moment: els fets, una nota de tancament i un apartat «Acabats» amb la data i quant ha durat; es pot reprendre i ampliar.",
+        "«Porta-la a un projecte» fa d'una idea un projecte nou o la posa dins d'un que ja tens, amb les dades ja omplertes.",
+        "Pestanya «Prototip» a les idees: Jekt et pregunta les parts que falten i la pàgina es desa sola.",
+        "24 plantilles per àmbit, situació i metodologia, amb la durada i les fases a cada targeta."
+      ],
+      "files": [
+        {
+          "platform": "windows",
+          "arch": "x64",
+          "kind": "exe",
+          "name": "ezProjekt-Setup-1.0.3.exe",
+          "url": "https://github.com/gerardtristan/ezprojekt-descarregues/releases/download/v1.0.3/ezProjekt-Setup-1.0.3.exe",
+          "size": 129605003,
+          "sha512": "Mfaxy99U/m2C++fzrbfoWN8rv9ObawC7tPsuVwQg9ba+T50aYkGmLBig16oP1vOW6Qy5V0OKLxRJH9DTdnoF8Q=="
+        },
+        {
+          "platform": "mac",
+          "arch": "universal",
+          "kind": "dmg",
+          "name": "ezProjekt-1.0.3-universal.dmg",
+          "url": "https://github.com/gerardtristan/ezprojekt-descarregues/releases/download/v1.0.3/ezProjekt-1.0.3-universal.dmg",
+          "size": 246492273,
+          "sha512": "DrPQbs0D5ErpT9wq61onabGLylYywexxMS0zeFEPH5I2v9sVT+ExH+tUZi/G8/vWS9CKCS5Ch0HVgEFEKekuXg=="
+        },
+        {
+          "platform": "linux",
+          "arch": "x64",
+          "kind": "appimage",
+          "name": "ezProjekt-1.0.3.AppImage",
+          "url": "https://github.com/gerardtristan/ezprojekt-descarregues/releases/download/v1.0.3/ezProjekt-1.0.3.AppImage",
+          "size": 140181430,
+          "sha512": "fhJmEz9G7DttqauXCsjGhZAkrvPgJCqY3wob4+TDHk7XTX1JLRQTi1RaHwRsaqswgedWldxAkH5VLNNeUHhvmQ=="
+        },
+        {
+          "platform": "linux",
+          "arch": "x64",
+          "kind": "deb",
+          "name": "ezprojekt_1.0.3_amd64.deb",
+          "url": "https://github.com/gerardtristan/ezprojekt-descarregues/releases/download/v1.0.3/ezprojekt_1.0.3_amd64.deb",
+          "size": 110645584,
+          "sha512": "M9fyVPeoF/w8mzZahp7khXDlc1B41A4Q8EPf9snn+ArS40vmaZ1ix+hIpGp7QzvRUq85cWQOuXA3rOp/niSsJQ=="
+        }
+      ]
+    },
+    {
       "version": "1.0.2",
       "date": "2026-12-08",
       "channel": "stable",
