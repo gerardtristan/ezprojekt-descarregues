@@ -1,6 +1,89 @@
 {
   "versions": [
     {
+      "version": "1.0.5",
+      "date": "2026-12-10",
+      "channel": "stable",
+      "notes": [
+        "Les pantalles fan servir tota l'amplada de la finestra: més targetes per fila, totes les columnes d'Idees a la vista i el text llarg amb una amplada còmoda de llegir.",
+        "Dins d'un projecte o d'un espai, les seccions són una columna al costat de la barra general (ja no hi ha pestanyes a dalt ni «Més vistes»). Cada columna es plega a icones amb el botó del peu, Ctrl+B o Ctrl+Maj+B, i ho recorda.",
+        "«Avui» és també la vista general: la teva càrrega d'aquesta setmana i la que ve, els indicadors de tots els projectes i les fites dels propers 14 dies, amb un filtre per espais i projectes que es recorda.",
+        "«Projectes» s'agrupa per espai (Personals primer), per origen (creats per mi, compartits per amics, compartits amb mi) o en una sola llista; cada targeta diu de quin espai és.",
+        "Jekt coneix tota l'app: pregunta-li com es fa qualsevol cosa i, amb «Ensenya-m'ho», et porta a la pantalla i t'assenyala on és.",
+        "Configuració › Avisos és una taula: cada tipus d'avís, agrupat (Tasques, Projecte, Xat, Equip i espais, Jekt i pressupost), amb tres caselles: A l'app, Al PC i Al correu. A sota, «No molestis», les hores de silenci, si la notificació ensenya el contingut i el resum per correu (cada hora, cada dia a l'hora que triïs o mai).",
+        "Els avisos de l'equip (missatges, mencions, peticions, propostes, validacions) també surten com a notificació del PC; un missatge no en fa si ja tens la conversa oberta al davant, i el que fas tu no t'avisa.",
+        "En un projecte compartit t'arriba un avís quan algú altre acaba, reobre, actualitza o comenta una tasca teva o que segueixes, t'hi uneix, en canvia les dates o hi afegeix un fitxer; als leads, «X ha canviat N tasques del projecte», en un sol avís cada 15 minuts.",
+        "El centre d'avisos té fonts per tipus amb el nombre de no llegits, i una marca als avisos que acaben d'arribar.",
+        "Correus d'avís amb la marca d'ezProjekt (quan es connecti el núvol): al moment per a mencions, assignacions i peticions, i la resta en un resum per projecte; cada correu diu per què el reps, porta «Obre a ezProjekt», «Canvia quins correus reps» i «Deixa de rebre aquest tipus» (un clic, sense entrar). Un avís que ja has llegit a l'app no s'envia.",
+        "La finestreta de «Sincronitzat» es tanca amb un clic fora, amb Esc, tornant a prémer el botó o amb la creueta «Tanca»; les notes de les balises també tenen la creueta.",
+        "Les targetes de Plantilles ja no trepitgen el títol: el nom a dalt, les dades a sota i «Crea un projecte» al peu, totes de la mateixa alçada.",
+        "A Equip › Persones, cada membre es lliga sol a la persona d’aquest ordinador amb el mateix correu o nom; si no n’hi ha, «Afegeix-la a Persones». El selector ja no diu «Cap».",
+        "A «Tots els meus documents», «Afegeix documents»: tria el projecte (i, si vols, la tasca) i els fitxers, o deixa’ls anar a la pantalla. Un document es pot moure a una altra tasca.",
+        "El Jekt de la tasca no ensenya cap botó mentre pensa: primer la resposta i, al final, «Torna-ho a demanar», «Parla’n amb Jekt» i «Ajuda’m a decidir».",
+        "El xat s'actualitza sol, al moment: els missatges, els «llegit» i els canvis de l'equip arriben sense canviar de pantalla, i la capçalera diu «En directe» o «Reconnectant…».",
+        "Les converses com a WhatsApp: la cara de cada persona a la llista i al costat dels seus missatges, els teus a la dreta i els dels altres a l'esquerra, separadors «Avui» i «Ahir», i Retorn per enviar.",
+        "Cada missatge teu diu si s'està enviant, si s'ha enviat, si l'ha rebut i si l'ha llegit; en un grup, «Informació del missatge» diu qui i quan.",
+        "Pots enviar imatges, vídeos i fitxers al xat (clip, arrossegant-los o Ctrl+V), fins a 50 MB; les imatges es veuen en petit i en gran, els vídeos s'obren amb el reproductor, i els d'un xat de projecte o de tasca queden als Documents i a la tasca.",
+        "«Actualitza l'estat» a cada tasca (també al Kanban i amb Ctrl+K): el % fet, l'estat, la confiança, un comentari, fitxers i la propera passa, amb l'historial d'estat de la tasca.",
+        "En marcar una tasca feta, el diàleg diu les hores contra les previstes i el cost aproximat; hi pots escriure què s'ha fet i adjuntar-hi fitxers.",
+        "Jekt redacta l'estat d'una tasca o millora el que has escrit, sempre amb la mateixa estructura i sense inventar xifres; tu l'acceptes, l'edites o la descartes.",
+        "Les actualitzacions d'estat surten al xat de la tasca, i al Kanban i a la taula (barra del %, confiança i «Sense notícies» quan fa dies que no se'n sap res).",
+        "A dalt a la dreta hi ha el teu perfil: la cara, el punt d'estat, el nom i el @nom. Prem-lo per canviar l'estat d'un clic (En línia, Absent, No molestis o Invisible), veure el càrrec o anar al teu perfil, a Configuració, a la privadesa o sortir.",
+        "El teu càrrec: escriu-lo a Configuració › Perfil i l'app el completa amb una llista de més de 200 càrrecs (sense haver de posar accents); els companys el veuen sota el teu nom.",
+        "«Qui soc» ja no cal triar-lo: l'app et troba a Persones pel correu o pel nom, i només pregunta si n'hi ha més d'una. Persones et marca amb «Tu».",
+        "Configuració › Pantalles: tria què veus en obrir l'app i ordena les targetes de l'Inici i la barra lateral arrossegant-les en una miniatura més gran.",
+        "Configuració, endreçada en pàgines (Compte, Aplicació, Jekt i IA, Equip, Extensions, Dades, Quant a), cada opció amb una nota d'una línia. La cerca troba una opció per com es diu o pel que fa («correu» troba «Tasques de correu») i t'hi porta.",
+        "«Equip» ara és «Espais»: els espais que administres i els que hi participes, en targetes, i a cada espai les persones, els càrrecs, els projectes, les invitacions i la configuració (canviar el nom, sortir o esborrar-lo).",
+        "Cada espai té càrrecs (Direcció, Responsable de projecte, Membre de l'equip, Col·laborador extern i Observador, i els teus): cadascun diu què pot fer i què veu.",
+        "Convidar va per passos: a qui (correu o @nom, o un codi), el càrrec que li recomanes i el resum. Qui rep la invitació entra amb aquell càrrec o en proposa un altre.",
+        "En un projecte d'un espai, el teu càrrec decideix què veus, i la franja de dalt diu quin és i què pots fer. «Veure l'app com a» ja no és a Configuració: qui administra fa «Prova com ho veu…» des del menú «Més».",
+        "Una tasca es pot assignar a un càrrec («Qualsevol …»); qui el té la troba a Avui, a «Tasques del teu càrrec», i se la pot quedar. A la càrrega surten com a «per repartir».",
+        "Idees: el tauler fa servir tota l'amplada, les columnes buides es fan estretes i cada columna diu què hi va; tota la targeta obre la idea.",
+        "La idea s'obre en un panell ample al costat del tauler, amb la descripció sencera, les dates i una sola acció principal segons l'estat; la resta, a «Més». Esc el tanca.",
+        "Sense idees, «Com funciona» explica els tres passos: apunta-la, decideix-la i converteix-la en projecte.",
+        "«Converteix en projecte»: un assistent per passos (projecte nou, dins d'un projecte que ja tens o com a proposta), ple amb el que diuen la idea, l'estudi i el prototip, amb camps opcionals per afinar el pla (objectiu, data límit, pressupost, equip, restriccions, metodologia i notes de referència). La idea queda «Convertida» i el projecte diu de quina idea ve.",
+        "En crear un projecte des d'una plantilla, «Adapta-la amb Jekt»: unes quantes preguntes que es poden saltar i els canvis que proposa, amb la previsualització, abans de crear-lo; «Crea'l tal qual» continua a un clic."
+      ],
+      "files": [
+        {
+          "platform": "windows",
+          "arch": "x64",
+          "kind": "exe",
+          "name": "ezProjekt-Setup-1.0.5.exe",
+          "url": "https://github.com/gerardtristan/ezprojekt-descarregues/releases/download/v1.0.5/ezProjekt-Setup-1.0.5.exe",
+          "size": 129783698,
+          "sha512": "COR6xTUxSeZlPmIZh8I7Ownhlj6Og23hxQoWjM8292DB4C3lUeuflQ2yx3jTGYcVYKDCsPxRW2WVicWpIySoZg=="
+        },
+        {
+          "platform": "mac",
+          "arch": "universal",
+          "kind": "dmg",
+          "name": "ezProjekt-1.0.5-universal.dmg",
+          "url": "https://github.com/gerardtristan/ezprojekt-descarregues/releases/download/v1.0.5/ezProjekt-1.0.5-universal.dmg",
+          "size": 246746348,
+          "sha512": "HS9ytfJkc2FL+Y6C3PI4CRY/G/Wwj2u5xyFo84V3IRqY+xyWE0BVzbqeKfsWyxGmIHyBZv7PCRpes6JjpcckEg=="
+        },
+        {
+          "platform": "linux",
+          "arch": "x64",
+          "kind": "appimage",
+          "name": "ezProjekt-1.0.5.AppImage",
+          "url": "https://github.com/gerardtristan/ezprojekt-descarregues/releases/download/v1.0.5/ezProjekt-1.0.5.AppImage",
+          "size": 140435773,
+          "sha512": "ZY3v5saWCHYVkqtp7+9slgw733tA782M1TCXktZQEIJpvBJNb6ekMOS0rwBBw8kYg3jUPA2EX0xg3ZLuzBX3/w=="
+        },
+        {
+          "platform": "linux",
+          "arch": "x64",
+          "kind": "deb",
+          "name": "ezprojekt_1.0.5_amd64.deb",
+          "url": "https://github.com/gerardtristan/ezprojekt-descarregues/releases/download/v1.0.5/ezprojekt_1.0.5_amd64.deb",
+          "size": 111081688,
+          "sha512": "pn4CS3hNnEU41mUFU4oi3wDST98LSa/wBjPIlq5tmyFJwcsXVTmYFnSpOjSy+OlntyymkDt6FZ0CgjqLvjAa7w=="
+        }
+      ]
+    },
+    {
       "version": "1.0.4",
       "date": "2026-12-09",
       "channel": "stable",
