@@ -1,6 +1,65 @@
 {
   "versions": [
     {
+      "version": "1.0.6",
+      "date": "2026-12-11",
+      "channel": "stable",
+      "notes": [
+        "Tots els avisos es poden marcar com a llegits, posposar i treure, també els de missatges, mencions, peticions d'entrar o d'editar, invitacions a un espai i càrrecs (abans, alguns d'aquests no es deixaven).",
+        "Un avís de l'equip que llegeixes en un ordinador surt llegit als teus altres ordinadors, i no hi torna a sonar.",
+        "«Tot llegit» marca tots els que pot; si algun falla, el centre diu quants i ho torna a provar sol.",
+        "«Assignada a» mostra primer els membres del projecte compartit (tu com «Jo»), després la resta de persones i els càrrecs, i un membre nou hi surt sense reiniciar.",
+        "En un projecte compartit, un membre que assigna una tasca a una altra persona la proposa al responsable: la tasca diu «Assignació proposada» fins que el responsable l'accepta o la rebutja des de la mateixa tasca, i a qui l'ha proposada li arriba un avís.",
+        "Un rol que no pot assignar veu el desplegable desactivat amb el motiu, i les persones sense compte hi surten marcades.",
+        "«M'uneixo» i «Me la quedo» canvien el desplegable al moment, i si hi treballa més d'una persona ho diu a sota.",
+        "L'estat d'un projecte ja es pot canviar: a la capçalera, «Esborrany» és un botó que obre els cinc estats (Esborrany, Actiu, En pausa, Completat i Arxivat), cadascun amb una frase del que vol dir. També des del menú de cada targeta de Projectes («Canvia l'estat») i amb Ctrl+K («Canvia l'estat del projecte»). Ctrl+Z ho desfà.",
+        "Si un projecte en esborrany ja té una tasca en curs o hores apuntades, t'ofereix passar-lo a Actiu; mai ho fa sol.",
+        "En un projecte compartit, el canvi d'estat del responsable arriba als altres ordinadors (Completat, amb la data d'acabament); qui no és responsable veu el botó desactivat i per què.",
+        "Les dues columnes es pleguen netes: primer s'esvaeixen els noms i després la columna s'estreny (en desplegar, a l'inrevés). Les icones ja no queden pintades fora de la columna ni darrere de la del projecte, i no es mouen de lloc mentre es plega.",
+        "Plegada, la barra general conserva a dalt la marca de Jekt, centrada; el logotip del projecte o de l'espai i els comptadors d'avisos també queden al seu lloc, i la marca de la secció activa acaba sempre sobre la seva icona.",
+        "Amb la finestra estreta les columnes passen a icones igual que quan les pleges tu; el botó del peu diu que estan plegades i les pots obrir allà mateix sense que es desi. El que tries amb la finestra gran es recorda.",
+        "Amb la finestra estreta i tasques en curs, la llista de tasques ja no fa lliscar tota la pantalla de costat: només es desplaça la taula."
+      ],
+      "files": [
+        {
+          "platform": "windows",
+          "arch": "x64",
+          "kind": "exe",
+          "name": "ezProjekt-Setup-1.0.6.exe",
+          "url": "https://github.com/gerardtristan/ezprojekt-descarregues/releases/download/v1.0.6/ezProjekt-Setup-1.0.6.exe",
+          "size": 129806824,
+          "sha512": "C33GWkE4zdJg/aWTjdRkUq/DUwEuZ6jHWqmbNQLLsA8DesB8GIjTxMALFUfSf/t4xROQliv0emk3B9yxKQ2dDw=="
+        },
+        {
+          "platform": "mac",
+          "arch": "universal",
+          "kind": "dmg",
+          "name": "ezProjekt-1.0.6-universal.dmg",
+          "url": "https://github.com/gerardtristan/ezprojekt-descarregues/releases/download/v1.0.6/ezProjekt-1.0.6-universal.dmg",
+          "size": 246799413,
+          "sha512": "MbY8x34hrWxhll2ILK3h/fQnO8YJZjTbDqoFmcyepDihReoJjGf3zadhipG/p3Z0Tf5CBSiTZRTUfmP6my8l3A=="
+        },
+        {
+          "platform": "linux",
+          "arch": "x64",
+          "kind": "appimage",
+          "name": "ezProjekt-1.0.6.AppImage",
+          "url": "https://github.com/gerardtristan/ezprojekt-descarregues/releases/download/v1.0.6/ezProjekt-1.0.6.AppImage",
+          "size": 140464315,
+          "sha512": "AqkUrYF/+tx99ktekfendtmgD81qQd3/Neblq+8JdSQzi9a/KmhpvHL0Q4LSGmo6f7zLAeHCGunp7a2CrXakZg=="
+        },
+        {
+          "platform": "linux",
+          "arch": "x64",
+          "kind": "deb",
+          "name": "ezprojekt_1.0.6_amd64.deb",
+          "url": "https://github.com/gerardtristan/ezprojekt-descarregues/releases/download/v1.0.6/ezprojekt_1.0.6_amd64.deb",
+          "size": 111134060,
+          "sha512": "51zi1n1MOdzIzQgHK3fe1Z86KCqy/weGgbqKRjnirvWjX4rQBbqlAgMwDwPG/EtXg6aVgpdZBx9rq1sSrBZp7A=="
+        }
+      ]
+    },
+    {
       "version": "1.0.5",
       "date": "2026-12-10",
       "channel": "stable",
